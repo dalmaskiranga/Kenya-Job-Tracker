@@ -2,6 +2,18 @@
 
 A Python web scraping and job tracking application that collects job opportunities from Work.ke, filters vacancies by job role and location, identifies new listings, and displays them through a Flask web interface.
 
+
+## 📸 Application Screenshots
+
+### Dashboard
+![Kenya Job Tracker Dashboard](screenshots/dashboard.png)
+
+### Job Listings
+![Job Listings](screenshots/job-listings.png)
+
+### Search Results
+![Search Results](screenshots/search-results.png)
+
 ## Features
 
 - Scrapes publicly accessible job listings.
